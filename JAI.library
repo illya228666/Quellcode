@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<library>
+  <!--JBuilder Library Definition File-->
+  <fullname>JAI</fullname>
+  <class>
+    <path>[C%|/jai-1_1_2-beta/lib/jai_codec.jar]</path>
+    <path>[C%|/jai-1_1_2-beta/lib/jai_core.jar]</path>
+    <path>[C%|/jai-1_1_2-beta/lib/mlibwrapper_jai.jar]</path>
+  </class>
+</library>

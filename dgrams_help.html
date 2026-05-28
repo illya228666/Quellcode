@@ -1,0 +1,552 @@
+<html>
+<head>
+<link rel="shortcut icon" href="dgrams_klein.gif">
+<title>Dgrams - Hilfe</title>
+</head>
+<style type="text/css">
+<!--
+h1 {  font-family: Geneva, Arial, Helvetica, san-serif}
+h2 { font-family: Geneva, Arial, Helvetica, san-serif ; margin-top: 50px}
+td {  font-family: Geneva, Arial, Helvetica, san-serif; font-size: small; color: #999999}
+-->
+</style>
+
+<body bgcolor="#FFFFFF" text="#000000" link="#0000FF" vlink="#0000FF" alink="#FF0000" leftmargin="10" topmargin="10" marginwidth="10" marginheight="10">
+<h1 align="center">Dgrams - Diagramm-Editor</h1>
+<p align="center"><font size="3">Version 1.0</font> </p>
+<p align="right">&copy; 2003 by Anika Otten</p>
+<p align="center">&nbsp;</p>
+<p>Um diese Datei (dgrams_help.html) drucken zu k&ouml;nnen, muss sie au&szlig;erhalb 
+  des Editors in einem Web-Browser ge&ouml;ffnet werden.</p>
+<hr>
+<h2>Inhalt<a name="inhalt"></a></h2>
+<ul>
+  <li><a href="#prog">&Uuml;ber das Programm</a></li>
+  <li><a href="#system">Systemvoraussetzungen</a> </li>
+  <li><a href="#start">Programmstart</a></li>
+  <li><a href="#use">Benutzungsoberfl&auml;che</a></li>
+  <li><a href="#create">Erstellen eines Diagramms</a> 
+    <ul>
+      <li><a href="#text">Texteingabe</a></li>
+      <li><a href="#line">Linien zeichnen</a></li>
+      <li><a href="#scale">Skalieren / Spiegeln</a></li>
+      <li><a href="#method">sonstige Eigenschaften</a></li>
+      <li><a href="#classes">Klassendiagramm</a></li>
+      <li><a href="#usecase">Anwendungsfalldiagramm</a></li>
+      <li><a href="#seq">Sequenzdiagramm</a></li>
+      <li><a href="#condition">Zustandsdiagramm</a></li>
+      <li><a href="#package">Pakete</a></li>
+      <li><a href="#ermodell">ER-Modell</a></li>
+    </ul>
+  </li>
+  <li><a href="#save">Speichern</a></li>
+</ul>
+<hr>
+<h2>&Uuml;ber das Programm<a name="prog"></a></h2>
+<p>Der Diagramm-Editor &quot;Dgrams&quot; entstand im Rahmen einer Diplomarbeit 
+  an der FH Braunschweig/Wolfenb&uuml;ttel im Fachbereich Informatik unter der 
+  Betreuung von Frau Prof. Dr. Lie im Sommersemester 2003.</p>
+<p>Bei diesem Editor handelt es sich um eine Zeichen-Anwendung, die speziell zum 
+  Erstellen von Entity-Relationship-Modellen sowie UML-Diagrammen entwickelt wurde. 
+  Er soll sowohl den Studierenden als auch den Lehrenden und Mitarbeitern der 
+  Fachhochschule als Werkzeug zum Software- und Datenbankentwurf dienen. </p>
+<p>Folgende Diagrammtypen k&ouml;nnen gezeichnet werden:</p>
+<ul>
+  <li>Entity-Relationship-Modelle und deren Erweiterung</li>
+  <li>Klassendiagramme</li>
+  <li>Anwendungsfalldiagramme</li>
+  <li>Aktivit&auml;tsdiagramme</li>
+  <li>Sequenzdiagramme</li>
+  <li>Kollaborationsdiagramme</li>
+  <li>Pakete</li>
+  <li>Zustandsdiagramme</li>
+</ul>
+<p align="right"><a href="#inhalt">zur&uuml;ck</a></p>
+<hr>
+<h2>Systemvoraussetzungen <a name="system"></a></h2>
+<p>Als Laufzeitumgebung ben&ouml;tigt das Programm die Java Runtime Environment 
+  (JRE) Version 1.4 oder h&ouml;her. Eine Bildschirmaufl&ouml;sung von mindestens 
+  1024 x 768 Pixeln wird empfohlen. Au&szlig;erdem sollten ausreichend Speicherressourcen 
+  vorhanden sein, damit keine Verz&ouml;gerungen beim Aufbau der Grafik auftreten.</p>
+<p align="right"><a href="#inhalt">zur&uuml;ck</a></p>
+<hr>
+<h2>Programmstart<a name="start"></a></h2>
+<p>Wenn das JRE in der richtigen Version installiert ist, kann der Editor auf 
+  zwei verschiedenen Wegen gestartet werden. Liegt er als .exe-Datei vor, reicht 
+  ein einfacher Doppelklick mit der Maus auf das Icon aus. </p>
+<p>Handelt es sich aber um ein .jar-Archiv, muss zuvor die beiliegende .bat-Datei 
+  angepasst werden. In dieser Datei muss der Pfad zum ausf&uuml;hrenden Programm 
+  der Laufzeitumgebung angegeben werden, der &uuml;berall unterschiedlich sein 
+  kann. Dieses Programm befindet sich in der Regel im Installationsverzeichnis 
+  der Laufzeitumgebung. Der Pfad kann z.B. wie folgt aussehen:</p>
+<div align="center"><b><font face="Arial, Helvetica, sans-serif">C:\jdk1.4\bin\java 
+  -classpath . -jar Dgrams.jar</font></b> </div>
+<p align="left">Der Start der Anwendung erfolgt dann durch einen Doppelklick auf 
+  die .bat-Datei.</p>
+<p>Bevor sich das Hauptfenster des Editors aufbaut, erscheint zun&auml;chst eine 
+  Dialogfenster. Hier muss angegeben werden, ob ein ER-Modell oder ein UML-Diagramm 
+  gezeichnet wird. Je nach Auswahl werden dann die nicht ben&ouml;tigten Schaltfl&auml;chen 
+  deaktiviert, um eine gr&ouml;&szlig;ere &Uuml;bersichtlichkeit zu gew&auml;hrleisten.</p>
+<p align="right"><a href="#inhalt">zur&uuml;ck</a></p>
+<hr>
+<h2>Benutzungsoberfl&auml;che<a name="use"></a></h2>
+<p>Die grafische Gestaltung des Editors richtet sich in seinen Grundz&uuml;gen 
+  nach dem Programm &quot;xfig&quot;, das Bestandteil des UNIX- bzw. LINUX-Betriebssystems 
+  ist. Hauptbestandteil des Diagramm-Editors ist die Zeichenfl&auml;che. Links 
+  und oberhalb von ihr befinden sich zwei Werkzeugleisten, sowie eine Men&uuml;leiste 
+  zur Bedienung des Programms. </p>
+<p>Die linke Leiste setzt sich aus neun Schaltfl&auml;chen zusammen, die jeweils 
+  einen bestimmten Diagrammtyp symbolisieren. Setzt sich ein Diagramm aus mehr 
+  als einer Komponente (Linien ausgeschlossen) zusammen, so &ouml;ffnet sich beim 
+  Klicken der entsprechenden Schaltfl&auml;che ein neues Fenster, in dem alle 
+  verschiedenen Komponenten f&uuml;r dieses Diagramm aufgelistet werden. Derartige 
+  Schaltfl&auml;chen sind durch eine nach unten gerichtete Pfeilspitze markiert. 
+  Klickt man mit der Maus auf ein Komponentensymbol, wird dieses Symbol in die 
+  linke obere Ecke der Zeichenfl&auml;che gezeichnet. F&uuml;r alle unmarkierten 
+  Schaltfl&auml;chen gilt, dass durch das Anklicken direkt die einzige Komponente, 
+  wie z.B. bei Paketen, gezeichnet wird. Die Funktionen dieser Leiste k&ouml;nnen 
+  ebenfalls &uuml;ber das Men&uuml; &quot;Ansicht&quot; der Men&uuml;leiste aufgerufen 
+  werden. </p>
+<p>Die Werkzeugleiste oberhalb der Zeichenfl&auml;che l&auml;sst sich in zwei 
+  Teile spalten. Die ersten f&uuml;nf Schaltfl&auml;chen umfassen folgende Standardfunktionen 
+  eines Editors: Neu, &Ouml;ffnen, Speichern, L&ouml;schen, Hilfe (ruft diese 
+  Seite auf). Der zweite Teil dient zur weiteren Manipulation des Diagramms sowie 
+  zum Hinzuf&uuml;gen eines Kommentars/OCL-Kommentars, einer Linie oder eines 
+  Textfeldes in das aktuelle Diagramm.</p>
+<p align="right"><a href="#inhalt">zur&uuml;ck</a></p>
+<hr>
+<h2>Erstellen eines Diagramms<a name="create"></a></h2>
+<p>Wie bereits im vorangehenden Abschnitt erl&auml;utert werden die geometrischen 
+  Elemente eines Diagramms, wie Rechtecke, Rauten, Kreise etc., durch Bet&auml;tigen 
+  der entsprechenden Schaltfl&auml;chen gezeichnet. Alles, was auf die Zeichenfl&auml;chen 
+  gezeichnete wird, kann beliebig mit der Maus bzw. den Pfeiltasten verschoben 
+  werden, nachdem es zuvor ausgew&auml;hlt worden ist. </p>
+<h4>Texteingabe<a name="text"></a></h4>
+<p>Um einem Diagrammelement eine Bezeichnung hinzuzuf&uuml;gen, muss zun&auml;chst 
+  das gew&uuml;nschte Element durch einen einfachen Mausklick markiert werden 
+  und dann mittels des Text-Buttons in der oberen Werkzeugleiste der Text-Dialog 
+  ge&ouml;ffnet werden. Je nachdem, ob f&uuml;r das selektierte Objekt mehrzeiliger 
+  Text erlaubt ist oder nicht, erscheint eine Registerkarte mit einem ein- oder 
+  mehrzeiligen Eingabefeld. Die Eingabe erfolgt &uuml;ber die Tastatur. Beim mehrzeiligen 
+  Textfeld k&ouml;nnen beliebig Zeilenumbr&uuml;che hinzugef&uuml;gt werden, die 
+  automatischen Umbr&uuml;che aufgrund der eingeschr&auml;nkten Gr&ouml;&szlig;e 
+  des Textfeldes werden jedoch nicht als Zeilenumbruch interpretiert. Sollte der 
+  Text &uuml;ber den Rand des Elementes hinausgehen, so wird dieses automatisch 
+  in der Gr&ouml;&szlig;e angepasst.</p>
+<p>Zus&auml;tzlich gibt es die M&ouml;glichkeit, ein Textfeld einzuf&uuml;gen. 
+  Dabei handelt es sich um ein Eingabefeld, dessen R&auml;nder unsichtbar werden, 
+  sobald Text eingegeben worden ist. &Uuml;ber dieses Textfeld l&auml;sst sich 
+  also frei positionierbarer Text einf&uuml;gen. Dies ist besonders dann sinnvoll, 
+  wenn die Beschriftung eines Elementes nicht an der gew&uuml;nschten Stelle erscheint. 
+</p>
+<p align="right"><a href="#inhalt">zur&uuml;ck</a></p>
+<h4>Linien zeichnen<a name="line"></a></h4>
+<p>Es lassen sich zwei verschiedene Arten von Linien zeichen. Einerseits gibt 
+  es die geraden Linien, die aus einen Start- und einem Endpunkt bestehen. Diese 
+  k&ouml;nnen mit der Maus gezeichnet werden, nachdem zuvor der Button f&uuml;r 
+  einfache Linien in der oberen Werkzeugleiste geklickt wurde. Zum Zeichnen muss 
+  mit der Maus auf die Zeichenfl&auml;che geklickt werden und bei gedr&uuml;ckter 
+  linker Maustaste die Linie gezogen werden. An der Stelle, wo die Maustaste wieder 
+  gel&ouml;st wird, endet die Linie. Die Schaltfl&auml;che muss f&uuml;r jede 
+  Linie neu gedr&uuml;ckt werden.</p>
+<p>Zus&auml;tzlich zu diesen einfachen Linien gibt es noch die verzweigten Linien. 
+  Auch daf&uuml;r gibt es einen entsprechenden Button, der vor dem Zeichnen bet&auml;tigt 
+  werden muss. Er befindet sich direkt neben dem f&uuml;r normale Linien. Auch 
+  hier beginnt das Zeichnen durch das Ziehen der Maus bei gedr&uuml;ckter linker 
+  Maustaste. F&uuml;r das Zeichnen verzweigter Linien gilt aber zus&auml;tzlich, 
+  dass jeder Mausklick auf der Zeichenfl&auml;che einen Eckpunkt f&uuml;r die 
+  Linie erzeugt. Erst durch einen Doppelklick der linken Maustaste endet die Linie.</p>
+<p>Wird eine Linie mit der rechten Maustaste angeklickt, &ouml;ffnet sich ein 
+  Kontextmen&uuml;, &uuml;ber welches verschiedene Eigenschaften der Linie bestimmt 
+  werden k&ouml;nnen. Folgende Optionen stehen &uuml;ber das Kontextmen&uuml; 
+  zur Verf&uuml;gung:</p>
+<ul>
+  <li>Darstellung als durchgezogene Linie</li>
+  <li>Darstellung als gestrichelte Linie</li>
+  <li>Verankerung l&ouml;sen/aktivieren
+    <ul>
+      <li>Linienanfang</li>
+      <li>Linienende</li>
+    </ul>
+  </li>
+  <li>Pfeilspitze hinzuf&uuml;gen: 
+    <ul>
+      <li>normaler Pfeil</li>
+      <li>Vererbung</li>
+      <li>Komposition</li>
+      <li>Aggregation</li>
+      <li>kleiner Pfeil</li>
+      <li>&quot;enth&auml;lt&quot;-Symbol</li>
+    </ul>
+  </li>
+  <li>Kardinalit&auml;ten eintragen</li>
+  <li>Prim&auml;rschl&uuml;ssel setzen (ER-Modell)</li>
+  <li>optionales Attribut markieren (ER-Modell)</li>
+  <li>Ende des Lebenszyklus (Sequenzdiagramm)</li>
+  <li>Linie l&ouml;schen</li>
+</ul>
+<p>F&uuml;r die Pfeile gilt, dass die Pfeilspitze immer am Linienende angef&uuml;gt 
+  wird. Es muss also darauf geachtet werden, dass eine Linie auch in der gew&uuml;nschten 
+  Richtung gezeichnet wird, wenn daraus ein Pfeil werden soll.</p>
+<p>Bei den Linien ist es au&szlig;erdem wichtig zu wissen, dass sie immer versuchen, 
+  sich an ein Diagrammelement &quot;anzuh&auml;ngen&quot;. Um diesen Verankerungsmechanismus 
+  abzuschalten, kann sowohl f&uuml;r den Linienanfang als auch f&uuml;r das Linienende 
+  &uuml;ber das Kontextmen&uuml; die Option &quot;Verankerung l&ouml;sen/aktivieren&quot; 
+  ausgew&auml;hlt werden. Erneutes Anklicken des Men&uuml;eintrags bewirkt das 
+  Aktivieren des Verankerungsmechanismus. Standardm&auml;&szlig;ig ist die Verankerung 
+  aktiv.</p>
+<p>Die Beschriftung der Linien erfolgt &uuml;ber die &quot;Text&quot;-Schaltfl&auml;che 
+  und wird immer oberhalb der Linie platziert. Wird &uuml;ber die Checkboxen im 
+  Textdialog eine Leserichtung angegeben, so wird eine entsprechende Pfeilspitze 
+  vor oder hinter dem Titel eingetragen. </p>
+<p align="right"><a href="#inhalt">zur&uuml;ck</a></p>
+<h4>Skalieren / Spiegeln<a name="scale"></a></h4>
+<p>Bei einigen wenigen Diagrammelementen besteht die M&ouml;glichkeit des Skalierens 
+  bzw. des Spiegelns. Diese erkennt man, wenn man ein Element mit der Maus ausw&auml;hlt. 
+  Besteht die M&ouml;glichkeit, so ist der entsprechende Button aktiviert, ansonsten 
+  deaktiviert. Sowohl die Schaltfl&auml;che f&uuml;r das Skalieren als auch die 
+  f&uuml;r das Spiegeln befinden sich in der Werkzeugleiste oberhalb der Zeichenfl&auml;che.</p>
+<p>Soll ein Element skaliert werden, muss nach dem Markieren des gew&uuml;nschten 
+  Elements der Skalieren-Button geklickt werden. Klickt man nun mit der linken 
+  Maustaste auf dieses Element und zieht bei gedr&uuml;ckter Maustaste, dann wird 
+  ein grauer Rahmen angezeigt, der die neue Gr&ouml;&szlig;e des Elementes simuliert. 
+  Um dem Element die neue Gr&ouml;&szlig;e zuzuweisen, muss lediglich die Maustaste 
+  wieder gel&ouml;st werden. Damit ist der Skalieren-Vorgang abgeschlossen. F&uuml;r 
+  erneutes Skalieren muss wieder die Schaltfl&auml;che geklickt werden. Folgende 
+  Objekte k&ouml;nnen skaliert werden:</p>
+<table width="46%" border="0" align="center">
+  <tr> 
+    <td width="59%" bgcolor="#EAEAEA"> 
+      <p><font face="Times New Roman, Times, serif"><b><font color="#000000">Sequenzdiagramm:</font></b></font></p>
+    </td>
+    <td width="41%" bgcolor="#EAEAEA"> 
+      <p><font color="#000000" face="Times New Roman, Times, serif">Steuerungsfokus</font></p>
+    </td>
+  </tr>
+  <tr> 
+    <td width="59%" bgcolor="#EAEAEA"> 
+      <p><font face="Times New Roman, Times, serif"><b><font color="#000000">Aktivit&auml;tsdiagramm:</font></b></font></p>
+    </td>
+    <td width="41%" bgcolor="#EAEAEA"> 
+      <p><font color="#000000" face="Times New Roman, Times, serif">Transition</font></p>
+    </td>
+  </tr>
+  <tr> 
+    <td width="59%" bgcolor="#EAEAEA"> 
+      <p><font face="Times New Roman, Times, serif"><b><font color="#000000">Pakete-Diagramm:</font></b></font></p>
+    </td>
+    <td width="41%" bgcolor="#EAEAEA"> 
+      <p><font color="#000000" face="Times New Roman, Times, serif">Paket</font></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="59%" bgcolor="#EAEAEA">
+      <p><font face="Times New Roman, Times, serif" color="#000000"><b>Zustandsdiagramm:</b></font></p>
+    </td>
+    <td width="41%" bgcolor="#EAEAEA">
+      <p><font color="#000000" face="Times New Roman, Times, serif">Unterzustand</font></p>
+    </td>
+  </tr>
+  <tr> 
+    <td width="59%" bgcolor="#EAEAEA"> 
+      <p><font face="Times New Roman, Times, serif"><b><font color="#000000">Use-Case-Diagramm:</font></b></font></p>
+    </td>
+    <td width="41%" bgcolor="#EAEAEA"> 
+      <p><font color="#000000" face="Times New Roman, Times, serif">Systemgrenze</font></p>
+    </td>
+  </tr>
+</table>
+<p>&nbsp;</p>
+<p>Lediglich zwei Diagrammelemente lassen sich spiegeln. Dabei handelt es sich 
+  um die Generalisierung/Spezialisierung und die Partition aus dem Entity-Relationship-Modell. 
+  Der Spiegeln-Vorgang beginnt, wie alle anderen Manipulationen auch, mit dem 
+  Markieren des Elementes. Klick man nun auf die Spiegeln-Schaltfl&auml;che, so 
+  wird das selektierte Objekt sofort vertikal gespiegelt. Erneutes Spiegeln f&uuml;hrt 
+  wieder zum Ausgangszustand zur&uuml;ck.</p>
+<p>&nbsp;</p>
+<p align="right"><a href="#inhalt">zur&uuml;ck</a></p>
+<h4 align="left">sonstige Eigenschaften<a name="method"></a></h4>
+<p align="left">Bei einigen Diagrammtypen ist es notwendig, den Elementen mehr 
+  als nur einen Titel hinzuzuf&uuml;gen. So verlangen zum Beispiel Klassen- und 
+  Zustandsdiagramme nach der Eingabe von Methoden und Attributen. F&uuml;r diese 
+  Eingaben existieren eigene Dialog-Fenster. Diese lassen sich &uuml;ber spezielle 
+  Kontextmen&uuml;s &ouml;ffnen, wenn man das entsprechende Diagrammelement mit 
+  der rechten Maustaste anklickt. Alle diese Dialog-Fenster werden gleicherma&szlig;en 
+  bedient: Klick man mit der rechten Maustaste in das Dialog-Fenster &ouml;ffnet 
+  sich wiederum ein Kontextmen&uuml;, welches die Optionen &quot;Neu&quot; und 
+  &quot;L&ouml;schen&quot; anbietet. Damit lassen sich neue Eintr&auml;ge hinzuf&uuml;gen 
+  und bereits vorhandene wieder l&ouml;schen. Nach der Best&auml;tigung &uuml;ber 
+  den OK-Button werden die neuen Eintr&auml;ge dem Diagramm hinzugef&uuml;gt.</p>
+<p align="left">Andere Manipulationen erfolgen direkt &uuml;ber das Kontextmen&uuml;. 
+  Dies gilt zum Beispiel f&uuml;r das Setzen des Prim&auml;rschl&uuml;ssels oder 
+  das Erzeugen eines mengenwertigen Attributs im ER-Modell.</p>
+<p align="left">Folgende Diagrammelemente lassen sich &uuml;ber Dialogfenster 
+  und Kontextmen&uuml;s weiter manipulieren:</p>
+<p align="left">&nbsp;</p>
+<table width="75%" border="0" align="center" bordercolor="#000000" bgcolor="#EAEAEA">
+  <tr bgcolor="#CCCCCC"> 
+    <td> 
+      <div align="left"><b><font color="#000000">Diagrammtyp</font></b></div>
+    </td>
+    <td> 
+      <div align="left"><b><font color="#000000">Element</font></b></div>
+    </td>
+    <td> 
+      <div align="left"><b><font color="#000000">Manipulation</font></b></div>
+    </td>
+  </tr>
+  <tr bgcolor="#EAEAEA"> 
+    <td bgcolor="#EAEAEA"> 
+      <div align="left"><font color="#000000" face="Times New Roman, Times, serif">Klassendiagramm</font></div>
+    </td>
+    <td bgcolor="#EAEAEA"> 
+      <div align="left"><font color="#000000" face="Times New Roman, Times, serif">Klasse</font></div>
+    </td>
+    <td bgcolor="#EAEAEA"> 
+      <div align="left"><font color="#000000" face="Times New Roman, Times, serif">Methoden 
+        eingeben </font></div>
+    </td>
+  </tr>
+  <tr bgcolor="#EAEAEA"> 
+    <td bgcolor="#EAEAEA"> 
+      <div align="left"><font color="#000000" face="Times New Roman, Times, serif">&nbsp;</font></div>
+    </td>
+    <td bgcolor="#EAEAEA"> 
+      <div align="left"><font color="#000000" face="Times New Roman, Times, serif">&nbsp;</font></div>
+    </td>
+    <td bgcolor="#EAEAEA"> 
+      <div align="left"><font color="#000000" face="Times New Roman, Times, serif"> 
+        Attribute eingeben</font></div>
+    </td>
+  </tr>
+  <tr> 
+    <td bgcolor="#EAEAEA"> 
+      <div align="left"><font color="#000000" face="Times New Roman, Times, serif">&nbsp;</font></div>
+    </td>
+    <td bgcolor="#EAEAEA"> 
+      <div align="left"><font color="#000000" face="Times New Roman, Times, serif">&nbsp;</font></div>
+    </td>
+    <td bgcolor="#EAEAEA"> 
+      <div align="left"><font color="#000000" face="Times New Roman, Times, serif"> 
+        Stereotyp eingeben (z.B. interface)</font></div>
+    </td>
+  </tr>
+  <tr> 
+    <td height="26" bgcolor="#EAEAEA"> 
+      <div align="left"><font color="#000000" face="Times New Roman, Times, serif">&nbsp;</font></div>
+    </td>
+    <td height="26" bgcolor="#EAEAEA"> 
+      <div align="left"><font color="#000000" face="Times New Roman, Times, serif">&nbsp;</font></div>
+    </td>
+    <td height="26" bgcolor="#EAEAEA"> <font color="#000000" face="Times New Roman, Times, serif"> 
+      Merkmale eingeben (z.B. abstract)</font></td>
+  </tr>
+  <tr> 
+    <td bgcolor="#EAEAEA"> 
+      <div align="left"><font color="#000000" face="Times New Roman, Times, serif">Zustandsdiagramm</font></div>
+    </td>
+    <td bgcolor="#EAEAEA"> 
+      <div align="left"><font color="#000000" face="Times New Roman, Times, serif">Zustand</font></div>
+    </td>
+    <td bgcolor="#EAEAEA"> 
+      <div align="left"><font color="#000000" face="Times New Roman, Times, serif"> 
+        Methoden eingeben</font></div>
+    </td>
+  </tr>
+  <tr> 
+    <td bgcolor="#EAEAEA"> 
+      <div align="left"><font color="#000000" face="Times New Roman, Times, serif">&nbsp;</font></div>
+    </td>
+    <td bgcolor="#EAEAEA"> 
+      <div align="left"><font color="#000000" face="Times New Roman, Times, serif">&nbsp;</font></div>
+    </td>
+    <td bgcolor="#EAEAEA"> 
+      <div align="left"><font color="#000000" face="Times New Roman, Times, serif"> 
+        Attribute eingeben</font></div>
+    </td>
+  </tr>
+  <tr> 
+    <td bgcolor="#EAEAEA"> 
+      <div align="left"><font color="#000000" face="Times New Roman, Times, serif">ER-Modell</font></div>
+    </td>
+    <td bgcolor="#EAEAEA"> 
+      <div align="left"><font color="#000000" face="Times New Roman, Times, serif">Attribut</font></div>
+    </td>
+    <td bgcolor="#EAEAEA"> 
+      <div align="left"><font color="#000000" face="Times New Roman, Times, serif">Prim&auml;rschl&uuml;ssel 
+        setzen</font></div>
+    </td>
+  </tr>
+  <tr> 
+    <td bgcolor="#EAEAEA"> 
+      <div align="left"><font color="#000000" face="Times New Roman, Times, serif">&nbsp;</font></div>
+    </td>
+    <td bgcolor="#EAEAEA"> 
+      <div align="left"><font color="#000000" face="Times New Roman, Times, serif">&nbsp;</font></div>
+    </td>
+    <td bgcolor="#EAEAEA"> 
+      <div align="left"><font color="#000000" face="Times New Roman, Times, serif">mengenwertiges 
+        Attribut setzen</font></div>
+    </td>
+  </tr>
+  <tr> 
+    <td bgcolor="#EAEAEA"> 
+      <div align="left"><font color="#000000" face="Times New Roman, Times, serif">Sequenzdiagramm</font></div>
+    </td>
+    <td bgcolor="#EAEAEA"> 
+      <div align="left"><font color="#000000" face="Times New Roman, Times, serif">Steuerungsfokus</font></div>
+    </td>
+    <td bgcolor="#EAEAEA"> 
+      <div align="left"><font color="#000000" face="Times New Roman, Times, serif">Ende 
+        des Lebenszyklus eintragen</font></div>
+    </td>
+  </tr>
+  <tr> 
+    <td bgcolor="#EAEAEA"> 
+      <div align="left"><font color="#000000" face="Times New Roman, Times, serif">Pakete</font></div>
+    </td>
+    <td bgcolor="#EAEAEA"> 
+      <div align="left"><font color="#000000" face="Times New Roman, Times, serif">Paket</font></div>
+    </td>
+    <td bgcolor="#EAEAEA"> 
+      <div align="left"><font color="#000000" face="Times New Roman, Times, serif">Paketinhalt 
+        eintragen</font></div>
+    </td>
+  </tr>
+</table>
+<p align="left">&nbsp;</p>
+<p align="right"><a href="#inhalt">zur&uuml;ck</a></p>
+<hr>
+<h4>Klassendiagramm<a name="classes"></a></h4>
+<p>Das Klassendiagramm besitzt als Element die Klasse in Form eines Rechtecks. 
+  Der Klassenname wird &uuml;ber die &quot;Text&quot;-Schaltfl&auml;che der oberen 
+  Werkzeugleiste eingetragen, nachdem die Klasse zuvor mit der Maus markiert worden 
+  ist. Ist die Klasse in ihrer Form nicht breit genug, so kann man vor und hinter 
+  dem Titel beliebig viele Leerzeichen einf&uuml;gen. Die Klasse wird dann automatisch 
+  breiter. </p>
+<p>Zum Hinzuf&uuml;gen von Attributen, Methoden und weiteren Eigenschaften wie 
+  Stereotyp oder Merkmalliste kann &uuml;ber &uuml;ber ein Kontextmen&uuml; ein 
+  Dialogfenster ge&ouml;ffnet werden. Dieses Dialogfenster besteht aus drei Registerkarten. 
+  Die erste dient zum Eintragen von Methoden. Um eine neue Methode hinzuzuf&uuml;gen, 
+  muss man mit der rechten Maustaste in die angezeigte Tabelle klicken und im 
+  sich &ouml;ffnenden Kontextmen&uuml; die Option &quot;Neu&quot; ausw&auml;hlen. 
+  Um in die neue Tabellenzeile Text einzuf&uuml;gen, muss die gew&uuml;nschte 
+  Zelle mit einem Doppelklick markiert werden. Analog dazu l&auml;sst sich &uuml;ber 
+  die Option &quot;L&ouml;schen&quot; ein Eintrag wieder entfernen. Dieser muss 
+  daf&uuml;r aber zuvor markiert worden sein. F&uuml;r die Attribute gilt die 
+  selbe Vorgehensweise wie f&uuml;r die Methoden.</p>
+<p>Die dritte Registerkarte bietet die M&ouml;glichkeit, verschiedene Eigenschaften 
+  f&uuml;r die Klasse festzulegen. Dazu stehen mehrere Checkboxen zur Verf&uuml;gung. 
+  Die Checkbox &quot;Objekt&quot; sorgt daf&uuml;r, dass keine Methoden eingetragen 
+  werden k&ouml;nnen und der Klassenname unterstrichen dargestellt wird. Die Klasse 
+  wird zum Objekt. <br>
+  W&auml;hlt man die Checkbox &quot;Multiobjekt&quot; aus, so wird das Klassensymbol 
+  durch das Symbol eines Multiobjekts ausgetauscht. Auch in diesem Fall wird der 
+  Klassenname unterstrichen. <br>
+  &Uuml;ber die Checkbox &quot;Qualifizierer&quot; l&auml;&szlig;t sich der Klasse 
+  ein sogenannter Qualifizierer hinzuf&uuml;gen. In diesem Fall wird seitlich 
+  an die Klasse ein Rechteck mit dem Text &quot;Qualifizierer&quot; angeh&auml;ngt. 
+  <br>
+  Klickt man die Checkbox &quot;Stereotyp&quot; an, so kann in dem zugeh&ouml;rigen 
+  Textfeld ein Name f&uuml;r den Stereotyp angegeben werden. Die eckigen Klammern 
+  aus der UML-Notation werden automatisch hinzugef&uuml;gt. <br>
+  Analog dazu kann &uuml;ber die Checkbox &quot;Merkmale&quot; eine Merkmalliste 
+  eingegeben werden. Sie erscheint in der Klasse unterhalb des Klassennamens und 
+  wird automatisch in geschweifte Klammer eingefasst. Abstrakte Klassen werden 
+  normalerweise auf zwei verschiedenen Wegen dargestellt. Entweder wird der Klassenname 
+  kursiv geschrieben, oder aber es wird das Merkmal {abstract} hinzugef&uuml;gt. 
+  Im Diagrammeditor ist zur Zeit nur die zweite M&ouml;glichkeit integriert.</p>
+<p align="right"><a href="#inhalt">zur&uuml;ck</a></p>
+<hr>
+<h4>Anwendungsfalldiagramm<a name="usecase"></a></h4>
+<p>Beim Anwendungsfalldiagramm ist es wichtig zu wissen, dass die Darstellung 
+  der Systemgrenze in der Gr&ouml;&szlig;e variabel ist. Das Rechteck kann also 
+  skaliert werden. Dazu muss es zun&auml;chst markiert werden. Klickt man nun 
+  die Schaltfl&auml;che &quot;Skalieren&quot; an, kann man durch anschlie&szlig;endes 
+  Anklicken des Rechtecks und gleichzeitigem Ziehen der Maus bei gedr&uuml;ckter 
+  Maustaste die Gr&ouml;&szlig;e &auml;ndern.</p>
+<p>Wie bei Paketen gilt auch hier ein Sonderfall beim Markieren. Da die Anwendungf&auml;lle 
+  innerhalb der Systemgrenzen positioniert werden, kann man das Rechteck der Systemgrenze 
+  nur markieren, indem man in die N&auml;he der Rechteck-Linien klick. Klickt 
+  man in die Mitte des Rechtecks, passiert gar nichts.</p>
+<p align="right"><a href="#inhalt">zur&uuml;ck</a></p>
+<hr>
+<h4>Sequenzdiagramm<a name="seq"></a></h4>
+<p>Sequenzdiagramme k&ouml;nnen sowohl vertikal als auch horizontal dargestellt 
+  werden. Standardm&auml;&szlig;ig verwendet der Editor die vertikale Darstellung. 
+  Das Kontextmen&uuml; des Steuerungsfokus kann dazu verwendet werden, diese Darstellung 
+  zu &auml;ndern. Zus&auml;tzlich bietet dieses Men&uuml; an, am Steuerungsfokus 
+  das Ende eines Lebenszyklus in Form eines Kreuzes einzutragen. Soll dieses Kreuz 
+  an einer Linie eingetragen werden, muss wiederum das Kontextmen&uuml; der Linie 
+  aufgerufen werden. Damit ein Steuerungsfokus einen anderen &uuml;berdeckt, kann 
+  die Option &quot;in den Vordergrund&quot; ausgew&auml;hlt werden. </p>
+<p>Klickt man ein Objekt des Sequenzdiagramms mit der rechten Maustaste an, so 
+  kann &uuml;ber das sich &ouml;ffnende Kontextmen&uuml; ein Dialogfenster ge&ouml;ffnet 
+  werden, &uuml;ber welches Merkmale eingetragen werden k&ouml;nnen. Die Merkmale 
+  werden automatisch in geschweiften Klammern eingefasst.</p>
+<p align="right"><a href="#inhalt">zur&uuml;ck</a></p>
+<hr>
+<h4>Zustandsdiagramm<a name="condition"></a></h4>
+<p>Im Zustandsdiagramm existiert auch ein Kontextmen&uuml;. Es l&auml;sst sich 
+  &ouml;ffnen, wenn man einen Zustand mit der rechten Maustaste anklickt. &Uuml;ber 
+  dieses Men&uuml; l&auml;sst sich ein Dialogfenster &ouml;ffnen, mit dem man 
+  einem Zustand Methoden und Attribute hinzuf&uuml;gen kann. Auch in diesem Fall 
+  werden Methoden und Attribute in Tabellen aufgelistet. Durch einen Rechtsklick 
+  in diese Tabellen l&auml;sst sich &uuml;ber das erscheinende Kontextmen&uuml; 
+  ein neuer Eintrag vornehmen bzw. ein vorhandener Eintrag entfernen. Um in eine 
+  neue Tabellenzeile Text einzuf&uuml;gen, muss die gew&uuml;nschte Zelle mit 
+  einem Doppelklick markiert werden. </p>
+<p align="right"><a href="#inhalt">zur&uuml;ck</a></p>
+<hr>
+<h4>Pakete<a name="package"></a></h4>
+<p>Ein Paket l&auml;sst sich &uuml;ber die Text-Schaltfl&auml;che beschriften, 
+  nachdem es zuvor markiert worden ist. Standardm&auml;&szlig;ig wird der Titel 
+  in der Mitte des Paketes eingetragen. Ist der Text gr&ouml;&szlig;er als das 
+  Paket, so passt sich dieses automatisch in der Gr&ouml;&szlig;e an. Wird das 
+  Paket skaliert oder werden Attribute eingetragen, dann erscheint der Titel auf 
+  dem oberen Rechteck der Reiterkarte. In diesem Fall ist die automatische Anpassung 
+  nicht mehr m&ouml;glich, und der Titel kann nur durch weiteres Skalieren richtig 
+  positioniert werden.</p>
+<p>Um dem Paket Attribute hinzuzuf&uuml;gen, l&auml;sst sich mit der rechten Maustaste 
+  ein Kontextmen&uuml; &ouml;ffnen, das den Zugriff auf ein Dialogfenster erm&ouml;glicht. 
+  In diesem Fenster werden alle Attribute in einer Tabelle dargestellt. Klickt 
+  man wiederum mit der rechten Maustaste in diese Tabelle, dann erscheint ein 
+  weiteres Kontextmen&uuml;, mit dem neue Attribute hinzugef&uuml;gt bzw. vorhandene 
+  gel&ouml;scht werden k&ouml;nnen. Um in eine neue Tabellenzeile Text einzuf&uuml;gen, 
+  muss die gew&uuml;nschte Zelle mit einem Doppelklick markiert werden.</p>
+<p>Wird ein Paket skaliert, so kann es nicht mehr durch beliebiges Anklicken markiert 
+  werden. Da im Inneren des Paketes andere Elemente platziert werden k&ouml;nnen, 
+  kann man das Paket nun nur noch markieren, indem man in die N&auml;he der Paketlinien 
+  klickt. </p>
+<p align="right"><a href="#inhalt">zur&uuml;ck</a></p>
+<hr>
+<h4>ER-Modell<a name="ermodell"></a></h4>
+<p>Auch beim ER-Modell k&ouml;nnen spezielle Einstellungen getroffen werden. Dies 
+  gilt vor allem f&uuml;r die Attribute. Um den Prim&auml;rschl&uuml;ssel in einem 
+  Attribut einzutragen, muss mit der rechten Maustaste das zugeh&ouml;rige Kontextmen&uuml; 
+  ge&ouml;ffnet und die Option &quot;Prim&auml;rschl&uuml;ssel&quot; ausgew&auml;hlt 
+  werden. Dann wird der Attributname unterstrichen dargestellt. Soll der Prim&auml;rschl&uuml;ssel 
+  als Kreis an einer Linie eingetragen werden, muss das Kontextmen&uuml; der Linie 
+  verwendet werden. Dies gilt auch f&uuml;r die Darstellung des optionalen Attributs. 
+  Das Kontextmen&uuml; des Attributs dient zus&auml;tzlich auch dazu, ein mengenwertiges 
+  Attribut zu erzeugen. W&auml;hlt man die entsprechende Option aus, so wird dem 
+  Attribut das entsprechende Symbol hinzugef&uuml;gt.</p>
+<p>Kardinalit&auml;ten und Pfeilspitzen werden ebenfalls &uuml;ber das Kontextmen&uuml; 
+  der betroffenen Linie eingetragen.</p>
+<p align="right"><a href="#inhalt">zur&uuml;ck</a></p>
+<hr>
+<h2>Speichern<a name="save"></a></h2>
+<p align="left">Diagramme k&ouml;nnen grunds&auml;tzlich auf zwei verschiedene 
+  Arten gesichert werden. Der Editor bietet die M&ouml;glichkeit, im XML-Format 
+  sowie im PNG-Format zu speichern. Wird ein Diagramm in einem xml-File gespeichert, 
+  so kann es jederzeit neu in den Editor geladen und weiterbearbeitet bzw. ge&auml;ndert 
+  werden. Im Gegensatz dazu erzeugt die PNG-Codierung eine einzige Grafik aus 
+  dem Diagramm. Diese Grafik kann zwar wieder in den Editor geladen werden, jedoch 
+  ist eine &Auml;nderung in dem Fall nicht mehr m&ouml;glich. Die Grafik kann 
+  also auch als &quot;Hintergrundbild&quot; betrachtet werden. Jedoch ist es m&ouml;glich, 
+  diese Grafik durch neue Elemente zu erg&auml;nzen.</p>
+<p align="right"><a href="#inhalt">zur&uuml;ck</a></p>
+<hr>
+<p>&nbsp;</p><p align="right">&nbsp;</p>
+</body>
+</html>

@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--JBuilder XML Project-->
+<project>
+  <property category="debug.0" name="BuildTargetOnDebug" value="com.borland.jbuilder.build.ProjectBuilder$ProjectBuildAction;make"/>
+  <property category="debug.0" name="SmartStepRedefineClasses" value="0"/>
+  <property category="debug.0" name="SmartStepSkipStaticInitializers" value="0"/>
+  <property category="debug.0" name="SmartStepSkipSynthetics" value="0"/>
+  <property category="javaFormatting" name="packageThreshold" value="0"/>
+  <property category="optimize.0" name="BuildTargetOnOptimize" value="com.borland.jbuilder.build.ProjectBuilder$ProjectBuildAction;make"/>
+  <property category="optimize.0" name="OptimizableType" value="com.borland.jbuilder.optimize.IntroOptimizeitProfiler"/>
+  <property category="runtime" name="DefaultConfiguration" value="-1"/>
+  <property category="runtime.0" name="BuildTargetOnRun" value="&lt;None&gt;"/>
+  <property category="runtime.0" name="ConfigurationName" value="Application"/>
+  <property category="runtime.0" name="RunnableType" value="com.borland.jbuilder.runtime.ApplicationRunner"/>
+  <property category="runtime.0" name="application.class" value="dgrams.Application"/>
+  <property category="serverservices" name="disabled.services" value=""/>
+  <property category="serverservices" name="single.server.name" value="Tomcat 4.0"/>
+  <property category="sys" name="AuthorLabel" value="@author"/>
+  <property category="sys" name="Autorefresh" value="1"/>
+  <property category="sys" name="BackupPath" value="bak"/>
+  <property category="sys" name="BeansInstantiate" value="false"/>
+  <property category="sys" name="BraceStyle" value="1"/>
+  <property category="sys" name="CheckStable" value="1"/>
+  <property category="sys" name="Company" value=""/>
+  <property category="sys" name="CompanyLabel" value="Organisation:"/>
+  <property category="sys" name="Copyright" value="Copyright (c) 2003"/>
+  <property category="sys" name="CopyrightLabel" value="Copyright:"/>
+  <property category="sys" name="DefaultPath" value="src"/>
+  <property category="sys" name="Description" value="Modellierungswerkzeuge f\u00fcr eER- und UML-Diagramme"/>
+  <property category="sys" name="DescriptionLabel" value="Beschreibung:"/>
+  <property category="sys" name="DocPath" value="doc"/>
+  <property category="sys" name="EventMatch" value="false"/>
+  <property category="sys" name="EventStyle" value="1"/>
+  <property category="sys" name="ExcludeClassEnabled" value="0"/>
+  <property category="sys" name="IncludeTestPath" value="1"/>
+  <property category="sys" name="InstanceVisibility" value="2"/>
+  <property category="sys" name="JDK" value="java version 1.4.1-b21"/>
+  <property category="sys" name="LastTag" value="0"/>
+  <property category="sys" name="Libraries" value="JBCL;JAI"/>
+  <property category="sys" name="MakeStable" value="0"/>
+  <property category="sys" name="OutPath" value="classes"/>
+  <property category="sys" name="SourcePath" value="src;test"/>
+  <property category="sys" name="TestPath" value="test"/>
+  <property category="sys" name="Title" value="Dgrams - Editor zur eER-/UML-Modellierung"/>
+  <property category="sys" name="TitleLabel" value="\u00dcberschrift:"/>
+  <property category="sys" name="Version" value="1.0"/>
+  <property category="sys" name="VersionLabel" value="@version"/>
+  <property category="sys" name="WorkingDirectory" value="."/>
+  <property category="sys" name="uidesign.size.dgrams.TextDialog" value="400,347"/>
+  <property category="sys" name="uidesign.size.dgrams.View_Infodialog" value="295,181"/>
+  <node name="dgrams.pictures" type="Package"/>
+  <node name="Standard-Doclet" type="Javadoc">
+    <property category="nodeJavadoc" name="directory" value="doc"/>
+    <property category="nodeJavadoc" name="displayAllOutput" value="0"/>
+  </node>
+  <file path="src/dgrams/Activity_Dialog.java"/>
+  <file path="src/dgrams/Activity.java"/>
+  <file path="src/dgrams/Actor.java"/>
+  <file path="src/dgrams/AddConnection.java"/>
+  <file path="src/dgrams/AddPolyLink.java"/>
+  <file path="src/dgrams/AddShape.java"/>
+  <file path="src/dgrams/Application.java"/>
+  <file path="src/dgrams/Attribute.java"/>
+  <file path="src/dgrams/Class_Dialog.java"/>
+  <file path="src/dgrams/ClassObject.java"/>
+  <file path="src/dgrams/ClassPopupMenu.java"/>
+  <file path="src/dgrams/ClassPropertyDialog.java"/>
+  <file path="src/dgrams/Collaboration_Dialog.java"/>
+  <file path="src/dgrams/Command.java"/>
+  <file path="src/dgrams/CommandProcessor.java"/>
+  <file path="src/dgrams/Comment.java"/>
+  <file path="src/dgrams/Condition_Dialog.java"/>
+  <file path="src/dgrams/Condition.java"/>
+  <file path="src/dgrams/ConditionPopupMenu.java"/>
+  <file path="src/dgrams/ConditionPropertyDialog.java"/>
+  <file path="src/dgrams/ControlFocus.java"/>
+  <file path="src/dgrams/Decision.java"/>
+  <file path="Dgrams.html"/>
+  <file path="src/dgrams/Diagram.java"/>
+  <file path="src/dgrams/DiagramViewer.java"/>
+  <file path="src/dgrams/DragSimulation.java"/>
+  <file path="src/dgrams/End.java"/>
+  <file path="src/dgrams/Entity.java"/>
+  <file path="src/dgrams/ER_Dialog.java"/>
+  <file path="src/dgrams/ExampleFileFilter.java"/>
+  <file path="src/dgrams/Generalization.java"/>
+  <file path="src/dgrams/HelpDialog.java"/>
+  <file path="src/dgrams/Link.java"/>
+  <file path="src/dgrams/LinkMovement.java"/>
+  <file path="src/dgrams/LinkPopupMenu.java"/>
+  <file path="src/dgrams/MoveAll.java"/>
+  <file path="src/dgrams/Movement.java"/>
+  <file path="src/dgrams/Multiplicity_Dialog.java"/>
+  <file path="src/dgrams/MyTableModel.java"/>
+  <file path="src/dgrams/NewDialog.java"/>
+  <file path="src/dgrams/OCLComment.java"/>
+  <file path="src/dgrams/Package_Dialog.java"/>
+  <file path="src/dgrams/Package.java"/>
+  <file path="src/dgrams/PackagePopupMenu.java"/>
+  <file path="src/dgrams/PackagePropertyDialog.java"/>
+  <file path="src/dgrams/Partition.java"/>
+  <file path="src/dgrams/PolyLink.java"/>
+  <file path="src/dgrams/PolyLinkMovement.java"/>
+  <file path="src/dgrams/Receiving.java"/>
+  <file path="src/dgrams/Relation.java"/>
+  <file path="src/dgrams/RemoveAll.java"/>
+  <file path="src/dgrams/Removement.java"/>
+  <file path="src/dgrams/Renaming.java"/>
+  <file path="src/dgrams/SaveDialog.java"/>
+  <file path="src/dgrams/ScaleSimulation.java"/>
+  <file path="src/dgrams/Scaling.java"/>
+  <file path="src/dgrams/Sending.java"/>
+  <file path="src/dgrams/SeqObject.java"/>
+  <file path="src/dgrams/Sequence_Dialog.java"/>
+  <file path="src/dgrams/SequencePopupMenu.java"/>
+  <file path="src/dgrams/Shape.java"/>
+  <file path="src/dgrams/ShapeListener.java"/>
+  <file path="src/dgrams/ShapePopupMenu.java"/>
+  <file path="src/dgrams/Start.java"/>
+  <file path="src/dgrams/SubCondition.java"/>
+  <file path="src/dgrams/SystemBorder.java"/>
+  <file path="src/dgrams/Text.java"/>
+  <file path="src/dgrams/TextDialog.java"/>
+  <file path="src/dgrams/Transition.java"/>
+  <file path="src/dgrams/UseCase_Dialog.java"/>
+  <file path="src/dgrams/UseCase.java"/>
+  <file path="src/dgrams/View_Infodialog.java"/>
+  <file path="src/dgrams/View.java"/>
+  <file path="src/dgrams/XMLLoader.java"/>
+</project>
