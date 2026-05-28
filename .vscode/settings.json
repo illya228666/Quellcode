@@ -1,0 +1,7 @@
+{
+  "files.encoding": "windows1252",
+  "java.project.sourcePaths": [
+    "src"
+  ],
+  "java.project.outputPath": "classes"
+}

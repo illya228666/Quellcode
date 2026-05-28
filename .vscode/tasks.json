@@ -1,0 +1,22 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build-dgrams",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-Command",
+        "New-Item -ItemType Directory -Force -Path classes | Out-Null; $sources = Get-ChildItem -Path src -Recurse -Filter *.java | ForEach-Object { $_.FullName }; javac -g -encoding Cp1252 -sourcepath src -d classes $sources; if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }; New-Item -ItemType Directory -Force -Path classes\\dgrams | Out-Null; Remove-Item -LiteralPath classes\\dgrams\\pictures -Recurse -Force -ErrorAction SilentlyContinue; Copy-Item -Path src\\dgrams\\pictures -Destination classes\\dgrams\\pictures -Recurse -Force"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": "$javac"
+    }
+  ]
+}

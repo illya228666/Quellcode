@@ -4,10 +4,9 @@ import javax.swing.JFileChooser;
 import java.io.*;
 import java.awt.Graphics;
 import java.util.*;
-import com.sun.media.jai.codec.*;
-import com.sun.media.*;
 import java.awt.*;
 import java.awt.image.*;
+import javax.imageio.ImageIO;
 
 
 import java.util.logging.*;
@@ -297,15 +296,8 @@ public class SaveDialog extends JFileChooser
     g.fillRect(0, 0, dim.width, dim.height);
     view.dviewer.diagram.paint(g);
     g.dispose();
-    // PNG-Codierung
-    ImageEncodeParam encodeParam = null;
-    String type = "PNG";
-    encodeParam = new PNGEncodeParam.Palette();
-    ((PNGEncodeParam.Palette)encodeParam).setBitDepth(2);
-    ImageEncoder enc = ImageCodec.createImageEncoder(type, new FileOutputStream(f),
-    encodeParam);
-    enc.encode(image.getData(), image.getColorModel());
-    enc.getOutputStream().close();
+    // PNG-Codierung ohne die alte JAI-Abhaengigkeit.
+    ImageIO.write(image, "png", f);
   }
 
   /**

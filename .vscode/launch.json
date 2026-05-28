@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Debug Dgrams",
+      "request": "launch",
+      "mainClass": "dgrams.Application",
+      "cwd": "${workspaceFolder}",
+      "classPaths": [
+        "${workspaceFolder}/classes"
+      ],
+      "sourcePaths": [
+        "${workspaceFolder}/src"
+      ],
+      "preLaunchTask": "build-dgrams"
+    }
+  ]
+}

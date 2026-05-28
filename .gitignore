@@ -1,0 +1,14 @@
+/classes/
+*.class
+
+# IDE / workspace metadata
+.metadata/
+.settings/
+
+# Logs and OS files
+*.log
+Thumbs.db
+.DS_Store
+
+# Common typo; keep the real .gitignore tracked.
+.gitignor
